@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NΞON SHOP — Future Fashion</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo">NΞ<span>ON</span></a>
+  <ul class="nav-links">
+    <li><a href="#categories">Shop</a></li>
+    <li><a href="#products">New In</a></li>
+    <li><a href="#sale">Sale</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:15px;">
+    <button class="nav-cart" onclick="cartPulse()">
+      CART
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="menu-close" onclick="toggleMenu()">✕</button>
+  <a href="#categories" onclick="toggleMenu()">Shop</a>
+  <a href="#products" onclick="toggleMenu()">New In</a>
+  <a href="#sale" onclick="toggleMenu()">Sale</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="particles" id="particles"></div>
+
+  <div class="hero-badge">2086 Collection — Now Live</div>
+  <h1 class="hero-title">
+    <span class="line1">WEAR THE</span>
+    <span class="line2 glitch" data-text="FUTURE">FUTURE</span>
+  </h1>
+  <p class="hero-sub">Cyberpunk fashion for the next generation. Premium drops, limited editions, and digital exclusives.</p>
+  <div class="hero-btns">
+    <a href="#products" class="btn-neon btn-primary"><span>Shop Collection</span></a>
+    <a href="#categories" class="btn-neon btn-outline"><span>Explore All</span></a>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">Free shipping over $80 <span>✦</span></span>
+    <span class="marquee-item">New drops every Friday <span>✦</span></span>
+    <span class="marquee-item">Limited edition NFT wearables <span>✦</span></span>
+    <span class="marquee-item">Exclusive member benefits <span>✦</span></span>
+    <span class="marquee-item">Cyberpunk fashion 2086 <span>✦</span></span>
+    <span class="marquee-item">Free shipping over $80 <span>✦</span></span>
+    <span class="marquee-item">New drops every Friday <span>✦</span></span>
+    <span class="marquee-item">Limited edition NFT wearables <span>✦</span></span>
+    <span class="marquee-item">Exclusive member benefits <span>✦</span></span>
+    <span class="marquee-item">Cyberpunk fashion 2086 <span>✦</span></span>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="section-header reveal">
+    <div class="section-tag">// Browse</div>
+    <h2 class="section-title">Shop by <span class="accent">Category</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="categories">
+    <div class="cat-card reveal" style="transition-delay:0.1s">
+      <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=600&q=80" alt="Jackets">
+      <div class="cat-info">
+        <div class="cat-name">Jackets</div>
+        <div class="cat-count">// 48 ITEMS</div>
+      </div>
+      <div class="cat-arrow">↗</div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.2s">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Footwear">
+      <div class="cat-info">
+        <div class="cat-name">Footwear</div>
+        <div class="cat-count">// 63 ITEMS</div>
+      </div>
+      <div class="cat-arrow">↗</div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.3s">
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Accessories">
+      <div class="cat-info">
+        <div class="cat-name">Accessories</div>
+        <div class="cat-count">// 91 ITEMS</div>
+      </div>
+      <div class="cat-arrow">↗</div>
+    </div>
+    <div class="cat-card reveal" style="transition-delay:0.4s">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&q=80" alt="Streetwear">
+      <div class="cat-info">
+        <div class="cat-name">Streetwear</div>
+        <div class="cat-count">// 127 ITEMS</div>
+      </div>
+      <div class="cat-arrow">↗</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="section-header reveal">
+    <div class="section-tag">// New Arrivals</div>
+    <h2 class="section-title">Latest <span class="accent">Drops</span></h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="products-grid">
+
+    <div class="product-card reveal" style="transition-delay:0.1s">
+      <div class="product-img-wrap">
+        <span class="product-badge badge-new">New</span>
+        <img src="https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=600&q=80" alt="Jacket">
+        <div class="product-overlay">
+          <button class="overlay-btn" title="Quick View">👁</button>
+          <button class="overlay-btn" title="Wishlist">♡</button>
+          <button class="overlay-btn" title="Compare">⟳</button>
+        </div>
+        <button class="add-cart-btn" onclick="addToCart()">+ ADD TO CART</button>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">NΞON / WEAR</div>
+        <div class="product-name">Holographic Bomber Jacket</div>
+        <div class="product-price-row">
+          <span class="price-new">$289</span>
+          <span class="price-old">$380</span>
+        </div>
+        <div class="product-stars">★★★★★ <span>(128)</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:0.2s">
+      <div class="product-img-wrap">
+        <span class="product-badge badge-hot">Hot</span>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Sneakers">
+        <div class="product-overlay">
+          <button class="overlay-btn" title="Quick View">👁</button>
+          <button class="overlay-btn" title="Wishlist">♡</button>
+          <button class="overlay-btn" title="Compare">⟳</button>
+        </div>
+        <button class="add-cart-btn" onclick="addToCart()">+ ADD TO CART</button>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">CYBER / STEP</div>
+        <div class="product-name">LED Runner Sneakers Pro</div>
+        <div class="product-price-row">
+          <span class="price-new">$340</span>
+        </div>
+        <div class="product-stars">★★★★☆ <span>(87)</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:0.3s">
+      <div class="product-img-wrap">
+        <span class="product-badge badge-sale">-40%</span>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Watch">
+        <div class="product-overlay">
+          <button class="overlay-btn" title="Quick View">👁</button>
+          <button class="overlay-btn" title="Wishlist">♡</button>
+          <button class="overlay-btn" title="Compare">⟳</button>
+        </div>
+        <button class="add-cart-btn" onclick="addToCart()">+ ADD TO CART</button>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">CHRONO / X</div>
+        <div class="product-name">Neon Smart Watch Series 9</div>
+        <div class="product-price-row">
+          <span class="price-new">$189</span>
+          <span class="price-old">$315</span>
+        </div>
+        <div class="product-stars">★★★★★ <span>(256)</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:0.4s">
+      <div class="product-img-wrap">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&q=80" alt="Hoodie">
+        <div class="product-overlay">
+          <button class="overlay-btn" title="Quick View">👁</button>
+          <button class="overlay-btn" title="Wishlist">♡</button>
+          <button class="overlay-btn" title="Compare">⟳</button>
+        </div>
+        <button class="add-cart-btn" onclick="addToCart()">+ ADD TO CART</button>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">VOID / CLOTH</div>
+        <div class="product-name">Oversized Cyber Hoodie Black</div>
+        <div class="product-price-row">
+          <span class="price-new">$145</span>
+          <span class="price-old">$180</span>
+        </div>
+        <div class="product-stars">★★★★☆ <span>(43)</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:0.1s">
+      <div class="product-img-wrap">
+        <span class="product-badge badge-new">New</span>
+        <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80" alt="Shoes">
+        <div class="product-overlay">
+          <button class="overlay-btn" title="Quick View">👁</button>
+          <button class="overlay-btn" title="Wishlist">♡</button>
+          <button class="overlay-btn" title="Compare">⟳</button>
+        </div>
+        <button class="add-cart-btn" onclick="addToCart()">+ ADD TO CART</button>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">PRISM / LABS</div>
+        <div class="product-name">Gradient Trail Runners V2</div>
+        <div class="product-price-row">
+          <span class="price-new">$220</span>
+        </div>
+        <div class="product-stars">★★★★★ <span>(19)</span></div>
+      </div>
+    </div>
+
+    <div class="product-card reveal" style="transition-delay:0.2s">
+      <div class="product-img-wrap">
+        <span class="product-badge badge-hot">Hot</span>
+        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Bag">
+        <div class="product-overlay">
+          <button class="overlay-btn" title="Quick View">👁</button>
+          <button class="overlay-btn" title="Wishlist">♡</button>
+          <button class="overlay-btn" title="Compare">⟳</button>
+        </div>
+        <button class="add-cart-btn" onclick="addToCart()">+ ADD TO CART</button>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">CARRY / TECH</div>
+        <div class="product-name">Tactical Cyber Backpack XL</div>
+        <div class="product-price-row">
+          <span class="price-new">$175</span>
+          <span class="price-old">$220</span>
+        </div>
+        <div class="product-stars">★★★★★ <span>(74)</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SALE BANNER -->
+<div class="banner reveal" id="sale">
+  <div class="banner-content">
+    <div class="banner-tag">⚡ Flash Sale — Limited Time</div>
+    <div class="banner-title">
+      <span>UP TO</span>
+      <span class="big" id="saleNum">70%</span>
+      <span>OFF</span>
+    </div>
+    <p class="banner-sub">Massive markdowns on last season's collection. Once it's gone, it's gone.</p>
+    <a href="#products" class="btn-neon btn-primary"><span>Shop the Sale</span></a>
+  </div>
+  <div class="banner-timer">
+    <div class="timer-block">
+      <span class="timer-num" id="timerH">08</span>
+      <div class="timer-label">Hours</div>
+    </div>
+    <div class="timer-sep">:</div>
+    <div class="timer-block">
+      <span class="timer-num" id="timerM">34</span>
+      <div class="timer-label">Mins</div>
+    </div>
+    <div class="timer-sep">:</div>
+    <div class="timer-block">
+      <span class="timer-num" id="timerS">59</span>
+      <div class="timer-label">Secs</div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div class="features reveal">
+  <div class="feature">
+    <span class="feature-icon">🚀</span>
+    <div class="feature-title">Express Delivery</div>
+    <p class="feature-text">Same-day dispatch on orders before 2PM. Tracked shipping worldwide.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">🔒</span>
+    <div class="feature-title">Secure Checkout</div>
+    <p class="feature-text">256-bit SSL encryption. Pay with crypto, card, or buy now pay later.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">↩️</span>
+    <div class="feature-title">30-Day Returns</div>
+    <p class="feature-text">No questions asked returns policy. Full refund guaranteed.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon">✦</span>
+    <div class="feature-title">Members Club</div>
+    <p class="feature-text">Earn points on every purchase. Early access to drops and exclusive discounts.</p>
+  </div>
+</div>
+
+<!-- NEWSLETTER -->
+<div class="newsletter reveal">
+  <h2 class="nl-title">Join the <span style="color:var(--neon-cyan);text-shadow:0 0 20px var(--neon-cyan)">Grid</span></h2>
+  <p class="nl-sub">Early access, exclusive drops, and member-only deals. No spam — ever.</p>
+  <div class="nl-form">
+    <input type="email" class="nl-input" placeholder="your@email.com">
+    <button class="nl-btn">SUBSCRIBE</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="about">
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="footer-logo">NΞ<span>ON</span></a>
+      <p class="footer-desc">Cyberpunk fashion for the bold. Premium drops, digital exclusives, and limited editions for the future generation.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-btn">𝕏</a>
+        <a href="#" class="social-btn">ig</a>
+        <a href="#" class="social-btn">tk</a>
+        <a href="#" class="social-btn">dc</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-title">Shop</div>
+      <ul class="footer-links">
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Best Sellers</a></li>
+        <li><a href="#">Sale</a></li>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">NFT Wearables</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Support</div>
+      <ul class="footer-links">
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Sizing Guide</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Accessibility</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2086 <span>NΞON SHOP</span> — All rights reserved.</p>
+    <p class="footer-copy">Built for the <span>future</span> // v2.0.86</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
